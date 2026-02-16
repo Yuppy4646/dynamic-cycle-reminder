@@ -1,5 +1,6 @@
 import React from 'react';
-import { Task, getTaskStatus as calcStatus } from '../lib/scheduler';
+import { Task } from '../types';
+import { getTaskStatus as calcStatus } from '../lib/scheduler';
 import { formatDistanceToNow, format } from 'date-fns';
 import { CheckCircle, Clock, AlertCircle } from 'lucide-react';
 
